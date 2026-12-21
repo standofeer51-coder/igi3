@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<voice-interaction-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:recognitionService="com.igi.assistant.IgiRecognitionService"
+    android:sessionService="com.igi.assistant.IgiSessionService"
+    android:settingsActivity="com.igi.assistant.MainActivity"
+    android:supportsAssist="true" />
