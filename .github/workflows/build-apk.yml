@@ -41,4 +41,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: igi-apk
-          path: build/outputs/apk/debug/app-debug.apk
+          path: build/outputs/apk/debug/igi-debug.apk
