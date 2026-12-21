@@ -23,7 +23,7 @@ jobs:
         id: model-cache
         uses: actions/cache@v4
         with:
-          path: app/src/main/assets/vosk-model-ru
+          path: src/main/assets/vosk-model-ru
           key: vosk-small-ru-0.22
 
       - name: Download Vosk model
@@ -31,8 +31,8 @@ jobs:
         run: |
           curl -L -o model.zip https://alphacephei.com/vosk/models/vosk-model-small-ru-0.22.zip
           unzip -q model.zip
-          mkdir -p app/src/main/assets
-          mv vosk-model-small-ru-0.22 app/src/main/assets/vosk-model-ru
+          mkdir -p src/main/assets
+          mv vosk-model-small-ru-0.22 src/main/assets/vosk-model-ru
           rm model.zip
 
       - name: Build debug APK
@@ -41,4 +41,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: igi-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: build/outputs/apk/debug/app-debug.apk

@@ -14,4 +14,3 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "igi"
-include(":app")
